@@ -1,17 +1,15 @@
 name: CI
 
-on:
-  push:
-    branches: [main]
-  pull_request:
+on: push
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
 
-      - uses: nwolverson/setup-purescript@ff0795267bfc3408ed3a4ffeaa69f78c512d187b
+      - uses: 
+          nwolverson/setup-purescript@ff0795267bfc3408ed3a4ffeaa69f78c512d187b
         with:
           purescript: "0.15.14"
           spago: "latest"
